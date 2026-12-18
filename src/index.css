@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Newsreader", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Brand palette derived directly from the Aadhya Endocare logo */
+  --color-brand-indigo: #231161;
+  --color-brand-indigo-deep: #13093A;
+  --color-brand-indigo-mid: #2E1A7A;
+  --color-brand-teal: #008B7D;
+  --color-brand-teal-light: #14B8A6;
+  --color-brand-mint: #A7F3D0;
+  --color-brand-mint-soft: #CCFBF1;
+  --color-brand-ivory: #F6F7FB;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+/* Subtle atmospheric cloud/radial glow matching the reference sections */
+.bg-indigo-atmosphere {
+  background: radial-gradient(ellipse 90% 60% at 50% 0%, rgba(46, 26, 122, 0.92) 0%, rgba(19, 9, 58, 0.97) 55%, #0d0628 100%);
+}
+
+.bg-teal-glow {
+  background: radial-gradient(circle at 75% 20%, rgba(0, 139, 125, 0.22), transparent 55%),
+              radial-gradient(circle at 20% 80%, rgba(46, 26, 122, 0.35), transparent 60%);
+}
+
+@keyframes cloud-drift {
+  0% {
+    transform: scale(1.14) translateX(-4%);
+  }
+  50% {
+    transform: scale(1.14) translateX(4%);
+  }
+  100% {
+    transform: scale(1.14) translateX(-4%);
+  }
+}
+
+.animate-cloud-drift {
+  animation: cloud-drift 18s ease-in-out infinite;
+}
