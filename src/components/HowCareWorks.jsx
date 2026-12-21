@@ -3,25 +3,25 @@ const VISIT_STEPS = [
     title: 'Consultation',
     description:
       'We review your symptoms, medical history, and daily routine together with Dr. N Krishna Reddy Yavasani — unhurried and in complete privacy.',
-    image: '/images/visit-consult.jpg',
+    image: '/images/visit-consultation.jpg',
   },
   {
     title: 'A Clear Plan',
     description:
       'You leave with a clear diagnostic and hormone roadmap—knowing exactly which labs matter, why they are ordered, and what comes next.',
-    image: '/images/service-thyroid.jpg',
+    image: '/images/visit-clear-plan.jpg',
   },
   {
     title: 'Targeted Treatment',
     description:
       'Precision insulin, thyroid, or metabolic therapy tailored to your body, explained step by step so you can follow it comfortably.',
-    image: '/images/service-diabetes.jpg',
+    image: '/images/visit-targeted-treatment.jpg',
   },
   {
     title: 'Ongoing Follow-Up',
     description:
       'Structured check-ins to track your HbA1c, hormone levels, and how you feel—adjusting your plan gently as your health stabilizes.',
-    image: '/images/service-metabolic.jpg',
+    image: '/images/visit-ongoing-followup.jpg',
   },
 ]
 

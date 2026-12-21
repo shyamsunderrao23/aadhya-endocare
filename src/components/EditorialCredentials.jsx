@@ -63,15 +63,15 @@ export default function EditorialCredentials() {
               <div className="absolute -right-3.5 -bottom-3.5 h-[88%] w-[88%] rounded-[32px] bg-[#13093A]" />
 
               {/* Main Portrait Frame */}
-              <div className="group relative z-10 flex flex-1 flex-col justify-between overflow-hidden rounded-[32px] border border-[#231161]/12 bg-gradient-to-b from-[#EAEFF8] via-[#F4F7FB] to-[#E3F7F4] pt-10 shadow-xl">
+              <div className="group relative z-10 flex flex-1 flex-col justify-between overflow-hidden rounded-[32px] border border-[#231161]/12 bg-gradient-to-b from-[#EAEFF8] via-[#F4F7FB] to-[#E3F7F4] pt-12 shadow-xl">
                 <span className="absolute top-4 right-4 z-20 rounded-full border border-[#159F98]/25 bg-white/90 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-[#159F98] backdrop-blur-sm shadow-2xs">
                   DM Endocrinology
                 </span>
-                <div className="flex flex-1 items-end justify-center overflow-hidden">
+                <div className="flex flex-1 items-end justify-center px-2">
                   <img
                     src={doctor.photo}
                     alt={doctor.name}
-                    className="h-full max-h-[520px] w-auto object-contain object-bottom transition duration-500 group-hover:scale-[1.02]"
+                    className="w-full max-w-full h-auto max-h-[540px] object-contain object-bottom transition duration-500 group-hover:scale-[1.02]"
                   />
                 </div>
 
@@ -112,11 +112,11 @@ export default function EditorialCredentials() {
             </p>
 
             {/* Doctor Studies & Academic Credentials as Circular Seals */}
-            <div className="mt-7 flex flex-wrap items-center gap-5 sm:gap-7">
+            <div className="mt-7 flex flex-nowrap items-center justify-between sm:justify-start gap-2.5 sm:gap-7">
               {/* Seal 1: MBBS, MD (General Medicine) */}
               <svg
                 viewBox="0 0 140 140"
-                className="h-28 w-28 sm:h-32 sm:w-32 shrink-0 drop-shadow-xs"
+                className="w-full max-w-[108px] sm:max-w-none sm:h-32 sm:w-32 aspect-square drop-shadow-xs"
                 role="img"
                 aria-label="MBBS, MD General Medicine"
               >
@@ -189,7 +189,7 @@ export default function EditorialCredentials() {
               {/* Seal 2: DM (Endocrinology) */}
               <svg
                 viewBox="0 0 140 140"
-                className="h-28 w-28 sm:h-32 sm:w-32 shrink-0 drop-shadow-xs"
+                className="w-full max-w-[108px] sm:max-w-none sm:h-32 sm:w-32 aspect-square drop-shadow-xs"
                 role="img"
                 aria-label="DM Endocrinology"
               >
@@ -251,7 +251,7 @@ export default function EditorialCredentials() {
               {/* Seal 3: Assistant Professor, KIMS */}
               <svg
                 viewBox="0 0 140 140"
-                className="h-28 w-28 sm:h-32 sm:w-32 shrink-0 drop-shadow-xs"
+                className="w-full max-w-[108px] sm:max-w-none sm:h-32 sm:w-32 aspect-square drop-shadow-xs"
                 role="img"
                 aria-label="Assistant Professor, KIMS"
               >
@@ -308,7 +308,7 @@ export default function EditorialCredentials() {
 
             {/* Interactive 3-Tab Switcher */}
             <div className="mt-9">
-              <div className="inline-flex flex-wrap gap-1.5 rounded-full border border-[#231161]/10 bg-white p-1.5 shadow-2xs">
+              <div className="grid w-full grid-cols-3 sm:inline-flex sm:w-auto gap-1 sm:gap-1.5 rounded-full border border-[#231161]/10 bg-white p-1 sm:p-1.5 shadow-2xs">
                 {TABS.map((tab) => {
                   const isActive = tab.id === activeTab
                   return (
@@ -316,7 +316,7 @@ export default function EditorialCredentials() {
                       key={tab.id}
                       type="button"
                       onClick={() => setActiveTab(tab.id)}
-                      className={`rounded-full px-5 py-2 text-xs sm:text-sm font-semibold transition cursor-pointer ${
+                      className={`rounded-full px-2 sm:px-5 py-2 text-[11px] sm:text-sm font-semibold whitespace-nowrap text-center transition cursor-pointer ${
                         isActive
                           ? 'bg-[#13093A] text-white shadow-xs'
                           : 'text-[#4A4660] hover:text-[#170D3E]'

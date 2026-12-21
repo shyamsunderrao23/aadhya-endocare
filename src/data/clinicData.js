@@ -90,7 +90,7 @@ export const SERVICES = [
     subTopics: ['Pituitary Axis', 'Adrenal Health', 'Calcium & Bone'],
     description:
       'Superspecialist evaluation of complex pituitary, adrenal, calcium, and parathyroid hormone imbalances.',
-    image: '/images/hero-clinic.jpg',
+    image: '/images/service-pituitary.jpg',
     tag: 'Complex Endocrine',
     highlightLabel: 'Precision',
     highlightValue: 'DM',
@@ -102,7 +102,7 @@ export const SERVICES = [
     subTopics: ['Cycle Balance', 'Hormone Panel', 'Metabolic Care'],
     description:
       'Root-cause hormonal, metabolic, and menstrual care for polycystic ovary syndrome and women’s endocrine wellness.',
-    image: '/images/waiting-lounge.jpg',
+    image: '/images/service-pcos.jpg',
     tag: 'Women’s Health',
     highlightLabel: 'Focus',
     highlightValue: 'Root',
