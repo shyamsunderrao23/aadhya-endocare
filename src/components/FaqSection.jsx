@@ -16,7 +16,7 @@ const FAQ_CATEGORIES = [
       },
       {
         q: 'Can insulin doses be simplified or adjusted safely?',
-        a: 'Yes. Dr. N Krishna Reddy Yavasani tailors insulin timing and dosing around your meals and daily schedule to minimize hypoglycemia while keeping blood sugars steady.',
+        a: 'Yes. Dr. Yavasani N Krishna Reddy tailors insulin timing and dosing around your meals and daily schedule to minimize hypoglycemia while keeping blood sugars steady.',
       },
       {
         q: 'Do you support Continuous Glucose Monitoring (CGM)?',
@@ -100,7 +100,7 @@ const FAQ_CATEGORIES = [
       },
       {
         q: 'Do these conditions require specialized hormone testing?',
-        a: 'Yes. Dynamic stimulation or suppression hormone tests and targeted MRI/CT correlation are guided directly by Dr. N Krishna Reddy Yavasani.',
+        a: 'Yes. Dynamic stimulation or suppression hormone tests and targeted MRI/CT correlation are guided directly by Dr. Yavasani N Krishna Reddy.',
       },
       {
         q: 'Can you review prior pituitary or adrenal scan reports?',

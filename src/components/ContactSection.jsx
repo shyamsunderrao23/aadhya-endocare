@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { CheckCircle2, MapPin, Phone } from 'lucide-react'
+import { CheckCircle2, Mail, MapPin, Phone } from 'lucide-react'
 import { CLINIC_INFO, SERVICES } from '../data/clinicData'
 
 export default function ContactSection() {
@@ -69,6 +69,16 @@ export default function ContactSection() {
                   >
                     <Phone className="h-3.5 w-3.5" />
                     {CLINIC_INFO.phoneDisplay}
+                  </a>
+                </div>
+                <div>
+                  <p className="text-white/75">Email</p>
+                  <a
+                    href={`mailto:${CLINIC_INFO.email}`}
+                    className="mt-0.5 inline-flex items-center gap-1.5 font-semibold text-white hover:underline"
+                  >
+                    <Mail className="h-3.5 w-3.5" />
+                    {CLINIC_INFO.email}
                   </a>
                 </div>
               </div>
@@ -150,7 +160,7 @@ export default function ContactSection() {
                         required
                         value={form.phone}
                         onChange={handleChange('phone')}
-                        placeholder="+91 94795 49999"
+                        placeholder="+91 94948 54444"
                         className="mt-1.5 w-full rounded-xl bg-[#FAF8F5] px-4 py-3 text-xs sm:text-sm text-[#170D3E] placeholder:text-[#4A4660]/55 outline-none ring-1 ring-[#231161]/10 focus:ring-[#159F98]"
                       />
                     </div>

@@ -6,7 +6,7 @@ const CASES = [
     id: 'obesity',
     title: 'Obesity & Weight Care',
     metric: '14 kg Healthy Reduction',
-    doctor: 'Dr. N Krishna Reddy Yavasani',
+    doctor: 'Dr. Yavasani N Krishna Reddy',
     timeline: '16 Weeks Care',
     bgImage: '/images/obesity-after.jpg',
     before: {
@@ -22,7 +22,7 @@ const CASES = [
     id: 'diabetes',
     title: 'Diabetes & Insulin Care',
     metric: 'HbA1c 9.4% → 6.3%',
-    doctor: 'Dr. N Krishna Reddy Yavasani',
+    doctor: 'Dr. Yavasani N Krishna Reddy',
     timeline: '12 Weeks Care',
     bgImage: '/images/service-diabetes.jpg',
     before: {
@@ -38,7 +38,7 @@ const CASES = [
     id: 'thyroid-pcos',
     title: 'Thyroid & PCOS Care',
     metric: 'Hormone Balance Restored',
-    doctor: 'Dr. N Krishna Reddy Yavasani',
+    doctor: 'Dr. Yavasani N Krishna Reddy',
     timeline: '10 Weeks Care',
     bgImage: '/images/service-thyroid.jpg',
     before: {

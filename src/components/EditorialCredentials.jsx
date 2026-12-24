@@ -37,7 +37,7 @@ const TABS = [
     points: [
       {
         title: 'Direct superspecialist review',
-        detail: 'Every consultation and follow-up is personally guided by Dr. N Krishna Reddy Yavasani',
+        detail: 'Every consultation and follow-up is personally guided by Dr. Yavasani N Krishna Reddy',
       },
       {
         title: 'Priority Consultation Registration',

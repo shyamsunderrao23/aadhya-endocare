@@ -82,7 +82,10 @@ export default function FooterCTA({ onBookClick }) {
                 {CLINIC_INFO.address}
               </p>
               <p className="mt-1.5 text-xs font-semibold text-[#5EEAD4]">
-                {CLINIC_INFO.phoneDisplay} · {CLINIC_INFO.tagline}
+                {CLINIC_INFO.phoneDisplay} · {CLINIC_INFO.email}
+              </p>
+              <p className="mt-1 text-xs text-slate-300/80">
+                {CLINIC_INFO.tagline}
               </p>
             </div>
 

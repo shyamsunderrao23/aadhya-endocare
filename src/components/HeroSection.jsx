@@ -47,7 +47,7 @@ export default function HeroSection({ onBookClick }) {
             <p className="mx-auto mt-5 max-w-lg text-xs sm:text-sm leading-relaxed text-slate-200/90">
               Superspeciality care for diabetes, thyroid, PCOS, and metabolic health led by{' '}
               <span className="whitespace-nowrap font-medium text-white">
-                Dr. N Krishna Reddy Yavasani
+                Dr. Yavasani N Krishna Reddy
               </span>
               . Clear answers and personalized care.
             </p>

@@ -2,7 +2,7 @@ const VISIT_STEPS = [
   {
     title: 'Consultation',
     description:
-      'We review your symptoms, medical history, and daily routine together with Dr. N Krishna Reddy Yavasani — unhurried and in complete privacy.',
+      'We review your symptoms, medical history, and daily routine together with Dr. Yavasani N Krishna Reddy — unhurried and in complete privacy.',
     image: '/images/visit-consultation.jpg',
   },
   {

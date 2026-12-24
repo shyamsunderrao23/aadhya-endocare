@@ -79,7 +79,7 @@ export default function AppointmentModal({ open, onClose }) {
               Request Priority Appointment
             </h3>
             <p className="mt-1 text-xs text-[#4A4660]">
-              Consultation with Dr. N Krishna Reddy Yavasani (DM Endocrinology)
+              Consultation with Dr. Yavasani N Krishna Reddy (DM Endocrinology)
             </p>
 
             <form onSubmit={handleSubmit} className="mt-5 space-y-4">

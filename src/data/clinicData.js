@@ -3,12 +3,13 @@ export const CLINIC_INFO = {
   tagline: 'Balanced Hormones, Better Lives',
   subtitle: 'Diabetes & Endocrinology Superspeciality Centre',
   status: 'Opening Shortly',
-  phoneDisplay: '947 954 9999',
-  phoneHref: 'tel:+919479549999',
-  whatsappNumber: '919479549999',
+  phoneDisplay: '9494854444',
+  phoneHref: 'tel:+919494854444',
+  whatsappNumber: '919494854444',
+  email: 'ynkr4444@gmail.com',
   address: '1st Floor, SVE One, 70-4-7, Opp. Mithra Heart Care, Sarpavaram Junction, Kakinada',
   doctor: {
-    name: 'Dr. N Krishna Reddy Yavasani',
+    name: 'Dr. Yavasani N Krishna Reddy',
     qualifications: 'MBBS, MD (General Medicine)',
     superSpeciality: 'DM (Endocrinology)',
     designation: 'Assistant Professor, KIMS',
@@ -121,7 +122,7 @@ export const VISIT_ACCORDIONS = [
     id: 'private-consults',
     title: 'Calm, unhurried thyroid & PCOS consultations',
     content:
-      'Hormonal symptoms affect energy, mood, and sleep. Every consultation gives you private, unhurried time with Dr. N Krishna Reddy Yavasani to connect every symptom to the right test.',
+      'Hormonal symptoms affect energy, mood, and sleep. Every consultation gives you private, unhurried time with Dr. Yavasani N Krishna Reddy to connect every symptom to the right test.',
   },
   {
     id: 'clear-reports',
