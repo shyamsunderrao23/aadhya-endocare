@@ -2,7 +2,7 @@ import ContactSection from './components/ContactSection'
 import EditorialCredentials from './components/EditorialCredentials'
 import FaqSection from './components/FaqSection'
 import FooterCTA from './components/FooterCTA'
-import GrandOpeningSection from './components/GrandOpeningSection'
+import GrandOpeningModal from './components/GrandOpeningModal'
 import HeroSection from './components/HeroSection'
 import HowCareWorks from './components/HowCareWorks'
 import Navbar from './components/Navbar'
@@ -26,12 +26,12 @@ function App() {
         <EditorialCredentials />
         <HowCareWorks onBookClick={scrollToContact} />
         <FaqSection onBookClick={scrollToContact} />
-        <GrandOpeningSection onBookClick={scrollToContact} />
         <ContactSection />
       </main>
 
       <FooterCTA onBookClick={scrollToContact} />
 
+      <GrandOpeningModal onBookClick={scrollToContact} />
       <WhatsAppFloat />
     </div>
   )
