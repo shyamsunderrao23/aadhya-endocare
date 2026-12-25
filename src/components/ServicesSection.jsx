@@ -53,22 +53,24 @@ export default function ServicesSection({ onBookClick }) {
           </p>
         </div>
 
-        {/* 3 Larger Cards Per Row spanning Left-to-Right */}
-        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-9">
-          {SERVICES.map((service) => (
+        {/* 3 Text-Only Service Cards Per Row */}
+        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+          {SERVICES.map((service, idx) => (
             <article
               key={service.id}
-              className="group flex flex-col overflow-hidden rounded-2xl border border-[#231161]/8 bg-white p-4 shadow-xs transition duration-300 hover:-translate-y-1 hover:shadow-md"
+              className="group flex flex-col justify-between rounded-2xl border border-[#231161]/10 bg-white/95 p-6 sm:p-7 shadow-xs backdrop-blur-xs transition duration-300 hover:-translate-y-1 hover:border-[#159F98]/45 hover:shadow-md"
             >
-              <div className="aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#13093A]/5">
-                <img
-                  src={service.image}
-                  alt={service.title}
-                  className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
-                />
-              </div>
-              <div className="px-2 pt-5 pb-3">
-                <h3 className="font-serif text-2xl sm:text-[1.65rem] font-normal text-[#170D3E] leading-snug">
+              <div>
+                <div className="flex items-center justify-between gap-3">
+                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#159F98]/12 text-xs font-bold text-[#159F98]">
+                    {String(idx + 1).padStart(2, '0')}
+                  </span>
+                  <span className="rounded-full bg-[#FAF8F5] px-3 py-1 text-[11px] font-semibold text-[#231161]/80">
+                    {service.tag}
+                  </span>
+                </div>
+
+                <h3 className="mt-5 font-serif text-2xl sm:text-[1.6rem] font-normal text-[#170D3E] leading-snug">
                   {service.title}
                 </h3>
                 <p className="mt-2.5 text-sm leading-relaxed text-[#4A4660]">

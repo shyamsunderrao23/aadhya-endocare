@@ -16,7 +16,7 @@ const FAQ_CATEGORIES = [
       },
       {
         q: 'Can insulin doses be simplified or adjusted safely?',
-        a: 'Yes. Dr. Yavasani N Krishna Reddy tailors insulin timing and dosing around your meals and daily schedule to minimize hypoglycemia while keeping blood sugars steady.',
+        a: 'Yes. Dr. Y. N. Krishna Reddy tailors insulin timing and dosing around your meals and daily schedule to minimize hypoglycemia while keeping blood sugars steady.',
       },
       {
         q: 'Do you support Continuous Glucose Monitoring (CGM)?',
@@ -100,7 +100,7 @@ const FAQ_CATEGORIES = [
       },
       {
         q: 'Do these conditions require specialized hormone testing?',
-        a: 'Yes. Dynamic stimulation or suppression hormone tests and targeted MRI/CT correlation are guided directly by Dr. Yavasani N Krishna Reddy.',
+        a: 'Yes. Dynamic stimulation or suppression hormone tests and targeted MRI/CT correlation are guided directly by Dr. Y. N. Krishna Reddy.',
       },
       {
         q: 'Can you review prior pituitary or adrenal scan reports?',
@@ -114,10 +114,10 @@ const FAQ_CATEGORIES = [
   },
   {
     id: 'pcos',
-    label: 'PMOS / PCOS',
+    label: 'PCOS',
     items: [
       {
-        q: 'How is PCOS / PMOS treated at Aadhya Endocare?',
+        q: 'How is PCOS treated at Aadhya Endocare?',
         a: 'We address the root hormonal and insulin-resistance drivers behind irregular cycles, acne, unwanted hair growth, and weight gain.',
       },
       {

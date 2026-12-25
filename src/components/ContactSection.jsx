@@ -54,12 +54,10 @@ export default function ContactSection() {
 
               <div className="mt-8 space-y-5 text-xs sm:text-[13px]">
                 <div>
-                  <p className="text-white/75">Monday – Friday</p>
-                  <p className="mt-0.5 font-semibold text-white">9:00 AM – 7:00 PM</p>
-                </div>
-                <div>
-                  <p className="text-white/75">Saturday</p>
-                  <p className="mt-0.5 font-semibold text-white">9:00 AM – 3:00 PM</p>
+                  <p className="text-white/75">Monday – Saturday</p>
+                  <p className="mt-0.5 font-semibold text-white">
+                    9:00 AM – 1:00 PM &nbsp;|&nbsp; Evening 5:00 PM – 8:00 PM
+                  </p>
                 </div>
                 <div>
                   <p className="text-white/75">Phone &amp; WhatsApp</p>
@@ -160,7 +158,7 @@ export default function ContactSection() {
                         required
                         value={form.phone}
                         onChange={handleChange('phone')}
-                        placeholder="+91 94948 54444"
+                        placeholder="+91 94795 49999"
                         className="mt-1.5 w-full rounded-xl bg-[#FAF8F5] px-4 py-3 text-xs sm:text-sm text-[#170D3E] placeholder:text-[#4A4660]/55 outline-none ring-1 ring-[#231161]/10 focus:ring-[#159F98]"
                       />
                     </div>
@@ -189,14 +187,11 @@ export default function ContactSection() {
                         className="mt-1.5 w-full rounded-xl bg-[#FAF8F5] px-4 py-3 text-xs sm:text-sm text-[#170D3E] outline-none ring-1 ring-[#231161]/10 focus:ring-[#159F98]"
                       >
                         <option value="">Select one...</option>
-                        <option value="Morning (9:00 AM – 12:30 PM)">
-                          Morning (9:00 AM – 12:30 PM)
+                        <option value="Morning (9:00 AM – 1:00 PM)">
+                          Morning (9:00 AM – 1:00 PM)
                         </option>
-                        <option value="Afternoon (12:30 PM – 4:00 PM)">
-                          Afternoon (12:30 PM – 4:00 PM)
-                        </option>
-                        <option value="Evening (4:00 PM – 7:00 PM)">
-                          Evening (4:00 PM – 7:00 PM)
+                        <option value="Evening (5:00 PM – 8:00 PM)">
+                          Evening (5:00 PM – 8:00 PM)
                         </option>
                       </select>
                     </div>

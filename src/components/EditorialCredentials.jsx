@@ -37,7 +37,7 @@ const TABS = [
     points: [
       {
         title: 'Direct superspecialist review',
-        detail: 'Every consultation and follow-up is personally guided by Dr. Yavasani N Krishna Reddy',
+        detail: 'Every consultation and follow-up is personally guided by Dr. Y. N. Krishna Reddy',
       },
       {
         title: 'Priority Consultation Registration',
@@ -63,25 +63,25 @@ export default function EditorialCredentials() {
               <div className="absolute -right-3.5 -bottom-3.5 h-[88%] w-[88%] rounded-[32px] bg-[#13093A]" />
 
               {/* Main Portrait Frame */}
-              <div className="group relative z-10 flex flex-1 flex-col justify-between overflow-hidden rounded-[32px] border border-[#231161]/12 bg-gradient-to-b from-[#EAEFF8] via-[#F4F7FB] to-[#E3F7F4] pt-12 shadow-xl">
-                <span className="absolute top-4 right-4 z-20 rounded-full border border-[#159F98]/25 bg-white/90 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-[#159F98] backdrop-blur-sm shadow-2xs">
+              <div className="group relative z-10 flex flex-1 flex-col justify-between overflow-hidden rounded-[32px] border border-[#231161]/12 bg-[#2B2E33] shadow-xl">
+                <span className="absolute top-4 right-4 z-20 rounded-full border border-[#159F98]/25 bg-white/95 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-[#159F98] backdrop-blur-sm shadow-2xs">
                   DM Endocrinology
                 </span>
-                <div className="flex flex-1 items-end justify-center px-2">
+                <div className="relative flex-1 overflow-hidden">
                   <img
                     src={doctor.photo}
                     alt={doctor.name}
-                    className="w-full max-w-full h-auto max-h-[540px] object-contain object-bottom transition duration-500 group-hover:scale-[1.02]"
+                    className="h-full min-h-[380px] w-full object-cover object-top transition duration-500 group-hover:scale-[1.02]"
                   />
                 </div>
 
                 {/* Frosted Bottom Signature Bar */}
-                <div className="border-t border-[#231161]/10 bg-white/88 px-6 py-4.5 text-center backdrop-blur-md">
+                <div className="border-t border-[#231161]/10 bg-white/95 px-5 py-4.5 text-center backdrop-blur-md">
                   <p className="whitespace-nowrap font-serif text-base sm:text-xl font-medium text-[#170D3E] leading-tight">
                     {doctor.name}
                   </p>
                   <p className="mt-1 text-xs font-semibold text-[#159F98]">
-                    {doctor.superSpeciality} · Assistant Professor, KIMS
+                    MD (General Medicine), DM (Endocrinology)
                   </p>
                 </div>
               </div>
